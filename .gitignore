@@ -1,0 +1,4 @@
+*.ttf
+node_modules
+*.tmp
+.env

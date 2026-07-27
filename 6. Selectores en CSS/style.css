@@ -1,0 +1,102 @@
+/* ### Selectores ### */
+
+/* selector universal */
+
+* {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+/* selector de etiqueta */
+h1 {
+    background: red;
+    color: white;
+    padding: 10px;
+
+}
+
+a {
+    font-size: 18px;
+    color: green;
+    text-decoration: none;
+}
+
+footer a {
+    color: red;
+}
+
+/* selector de id */
+#description,
+#titleh1 {
+    border: 5px solid black;
+    padding: 15px;
+}
+
+#titleh1 {
+    background: blue;
+    border: 2px dashed white;
+}
+
+/* selector de clase */
+.paragraph {
+    font-style: italic;
+    /* text-decoration: underline; */
+    font-weight: bold;
+    padding: 10px;
+}
+
+.paragraph1 {
+    background-color: green;
+    color: white;
+}
+
+.paragraph3 {
+    background-color: orange;
+    color: black;
+}
+
+/* selector de atributo */
+
+#user form {
+    border: 5px solid blue;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    padding: 20px;
+}
+
+#user form * {
+    display: block;
+}
+
+input[type="text"] {
+    margin-bottom: 15px;
+    padding: 10px;
+    width: 300px;
+}
+
+input[type="submit"] {
+    background: green;
+    color: white;
+    padding: 15px;
+    font-size: 15px;
+    text-transform: uppercase;
+    border: 1px solid black;
+    cursor: pointer;
+}
+
+/* selectores hijos */
+
+#menu>li>a {
+    font-size: 18px;
+    color: red;
+    text-decoration: none;
+}
+
+/* Prioridad de estilos */
+#greeting h1 {
+    background: brown !important;
+}
+
+h1 {
+    background: purple !important;
+}
