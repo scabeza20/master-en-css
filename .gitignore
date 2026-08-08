@@ -1,4 +1,7 @@
 *.ttf
-node_modules
+node_modules/
 *.tmp
 *.env
+dist/
+test/
+temp/
